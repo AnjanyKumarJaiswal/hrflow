@@ -2,7 +2,7 @@
 
 A premium, production-ready HR Workflow Designer built with **Next.js 16**, **React Flow**, **Zustand**, and **TypeScript**. Design, configure, and simulate complex HR workflows visually.
 
-![HRFlow Preview](./public/preview.png)
+![HRFlow Preview](./public/images/project-view.png)
 
 ---
 
